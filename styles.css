@@ -225,17 +225,19 @@ form button {
     padding-bottom: 20px;
 }
 
-@media (width < 850px) {
-    .photo-strip {
-        grid-template-columns: 1fr;
-    }
-}
-
 .photo-strip, img {
     width: 200px;
     height: 200px;  
     object-fit: cover;
     justify-self: center;  
+}
+
+@media (width < 850px) {
+    .photo-strip {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        height: auto;
+    }
 }
 
 #screening {
