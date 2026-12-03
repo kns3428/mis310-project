@@ -232,7 +232,7 @@ form button {
     justify-self: center;  
 }
 
-@media (width < 850px) {
+@media (width < 750px) {
     .photo-strip {
         grid-template-columns: 1fr;
         max-width: 100%;
