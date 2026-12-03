@@ -135,6 +135,12 @@ a:hover {
     gap: 30px;   
 }
 
+@media (width < 850px) {
+    .grid-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
 .grid-layout1 {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -171,10 +177,9 @@ a:hover {
 .photo-gallery {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
+    gap: 30px;
     padding-bottom: 10px;
-    margin-left: 300px;
-    margin-right: 300px;
+    justify-self: center; 
 }
 
 @media (width < 850px) {
@@ -218,6 +223,12 @@ form button {
     justify-content: center;
     padding-top: 10px;
     padding-bottom: 20px;
+}
+
+@media (width < 850px) {
+    .photo-strip {
+        grid-template-columns: 1fr;
+    }
 }
 
 .photo-strip, img {
